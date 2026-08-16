@@ -511,7 +511,7 @@ export function displayMeals(meals, recipesGrid) {
 }
 
 // ============================================================
-// Meal Areas country 
+// Meal Areas country
 // ============================================================
 
 export function displayMealAreas(areas, areasContainer) {
@@ -1003,7 +1003,6 @@ export function updateFoodLogSummary(
   }
 }
 
-
 // ============================================================
 // render Modal creation
 // ============================================================
@@ -1017,154 +1016,154 @@ export function renderLogMealModal() {
     "fixed inset-0 bg-black/50 flex items-center justify-center z-50 hidden";
 
   modal.innerHTML = `
-    <div
-      class="bg-white rounded-2xl w-full max-w-xl mx-4 shadow-2xl"
-    >
-      <div class="text-left p-8">
+    <div class="bg-white rounded-2xl p-6 max-w-md w-full mx-4">
 
-        <div class="flex items-center gap-5 mb-8">
+      <div class="flex items-center gap-4 mb-6">
 
-          <img
-            id="log-meal-image"
-            src=""
-            alt="Meal"
-            class="w-20 h-20 rounded-xl object-cover"
-          />
+        <img
+          id="log-meal-image"
+          src="https://www.themealdb.com/images/media/meals/wyxwsp1486979827.jpg"
+          alt="Chicken Handi"
+          class="w-16 h-16 rounded-xl object-cover"
+        >
 
-          <div>
-            <h2 class="text-2xl font-bold text-gray-900">
-              Log This Meal
-            </h2>
+        <div>
 
-            <p
-              id="log-meal-name"
-              class="text-lg text-gray-500 mt-1"
-            ></p>
-          </div>
-
-        </div>
-
-        <div class="mb-8">
-
-          <h3 class="text-lg font-semibold text-gray-700 mb-4">
-            Number of Servings
+          <h3 class="text-xl font-bold text-gray-900">
+            Log This Meal
           </h3>
 
-          <div class="flex items-center gap-4">
-
-            <button
-              id="decrease-serving-btn"
-              type="button"
-              class="w-12 h-12 rounded-xl bg-gray-100 text-gray-600 text-3xl"
-            >
-              -
-            </button>
-
-            <div
-              id="servings-count"
-              class="w-32 h-14 rounded-xl border-2 border-gray-200 flex items-center justify-center text-2xl font-bold"
-            >
-              1
-            </div>
-
-            <button
-              id="increase-serving-btn"
-              type="button"
-              class="w-12 h-12 rounded-xl bg-gray-100 text-gray-600 text-3xl"
-            >
-              +
-            </button>
-
-          </div>
-
-        </div>
-
-        <div class="bg-emerald-50 rounded-2xl px-7 py-6 mb-8">
-
-          <p class="text-lg text-gray-600 mb-4">
-            Estimated nutrition per serving:
+          <p
+            id="log-meal-name"
+            class="text-gray-500 text-sm"
+          >
+            Chicken Handi
           </p>
 
-          <div class="grid grid-cols-4 gap-3 text-center">
-
-            <div>
-              <p
-                id="log-calories"
-                class="text-2xl font-bold text-emerald-600"
-              >
-                0
-              </p>
-
-              <p class="text-sm text-gray-500 mt-1">
-                Calories
-              </p>
-            </div>
-
-            <div>
-              <p
-                id="log-protein"
-                class="text-2xl font-bold text-blue-600"
-              >
-                0g
-              </p>
-
-              <p class="text-sm text-gray-500 mt-1">
-                Protein
-              </p>
-            </div>
-
-            <div>
-              <p
-                id="log-carbs"
-                class="text-2xl font-bold text-orange-500"
-              >
-                0g
-              </p>
-
-              <p class="text-sm text-gray-500 mt-1">
-                Carbs
-              </p>
-            </div>
-
-            <div>
-              <p
-                id="log-fat"
-                class="text-2xl font-bold text-purple-600"
-              >
-                0g
-              </p>
-
-              <p class="text-sm text-gray-500 mt-1">
-                Fat
-              </p>
-            </div>
-
-          </div>
-
         </div>
 
-        <div class="flex gap-4">
+      </div>
+
+      <div class="mb-6">
+
+        <label class="block text-sm font-semibold text-gray-700 mb-2">
+          Number of Servings
+        </label>
+
+        <div class="flex items-center gap-3">
 
           <button
-            id="cancel-log-meal-btn"
+            id="decrease-serving-btn"
             type="button"
-            class="flex-1 h-14 rounded-xl bg-gray-100 text-gray-700 text-lg font-semibold"
+            class="w-10 h-10 rounded-lg bg-gray-100 hover:bg-gray-200 flex items-center justify-center"
           >
-            Cancel
+            <i class="fa-solid fa-minus text-gray-600"></i>
           </button>
 
-          <button
-            id="confirm-log-meal-btn"
-            type="button"
-            class="flex-1 h-14 rounded-xl bg-blue-600 text-white text-lg font-semibold flex items-center justify-center gap-3"
+          <div
+            id="servings-count"
+            class="w-20 text-center text-xl font-bold border-2 border-gray-200 rounded-lg py-2"
           >
-            <i class="fa-solid fa-clipboard-list"></i>
-            Log Meal
+            1
+          </div>
+
+          <button
+            id="increase-serving-btn"
+            type="button"
+            class="w-10 h-10 rounded-lg bg-gray-100 hover:bg-gray-200 flex items-center justify-center"
+          >
+            <i class="fa-solid fa-plus text-gray-600"></i>
           </button>
 
         </div>
 
       </div>
+
+      <div class="bg-emerald-50 rounded-xl p-4 mb-6">
+
+        <p class="text-sm text-gray-600 mb-2">
+          Estimated nutrition per serving:
+        </p>
+
+        <div class="grid grid-cols-4 gap-2 text-center">
+
+          <div>
+            <p
+              class="text-lg font-bold text-emerald-600"
+              id="log-calories"
+            >
+              2152
+            </p>
+
+            <p class="text-xs text-gray-500">
+              Calories
+            </p>
+          </div>
+
+          <div>
+            <p
+              class="text-lg font-bold text-blue-600"
+              id="log-protein"
+            >
+              111g
+            </p>
+
+            <p class="text-xs text-gray-500">
+              Protein
+            </p>
+          </div>
+
+          <div>
+            <p
+              class="text-lg font-bold text-amber-600"
+              id="log-carbs"
+            >
+              201g
+            </p>
+
+            <p class="text-xs text-gray-500">
+              Carbs
+            </p>
+          </div>
+
+          <div>
+            <p
+              class="text-lg font-bold text-purple-600"
+              id="log-fat"
+            >
+              132g
+            </p>
+
+            <p class="text-xs text-gray-500">
+              Fat
+            </p>
+          </div>
+
+        </div>
+
+      </div>
+
+      <div class="flex gap-3">
+
+        <button
+          id="cancel-log-meal-btn"
+          type="button"
+          class="flex-1 py-3 bg-gray-100 text-gray-700 rounded-xl font-semibold hover:bg-gray-200 transition-all"
+        >
+          Cancel
+        </button>
+
+        <button
+          id="confirm-log-meal-btn"
+          type="button"
+          class="flex-1 py-3 bg-blue-600 text-white rounded-xl font-semibold hover:bg-blue-700 transition-all"
+        >
+          <i class="fa-solid fa-clipboard-list mr-2"></i>
+          Log Meal
+        </button>
+
+      </div>
+
     </div>
   `;
 
@@ -1177,43 +1176,29 @@ export function renderLogMealModal() {
 // open and close Modal
 // ============================================================
 
-export function openLogMealModal(
-  modal,
-  meal,
-  nutrition,
-  onConfirm,
-) {
+export function openLogMealModal(modal, meal, nutrition, onConfirm) {
   if (!modal || !meal || !nutrition) return;
 
   const image = modal.querySelector("#log-meal-image");
   const name = modal.querySelector("#log-meal-name");
 
-  const servingsElement =
-    modal.querySelector("#servings-count");
+  const servingsElement = modal.querySelector("#servings-count");
 
-  const caloriesElement =
-    modal.querySelector("#log-calories");
+  const caloriesElement = modal.querySelector("#log-calories");
 
-  const proteinElement =
-    modal.querySelector("#log-protein");
+  const proteinElement = modal.querySelector("#log-protein");
 
-  const carbsElement =
-    modal.querySelector("#log-carbs");
+  const carbsElement = modal.querySelector("#log-carbs");
 
-  const fatElement =
-    modal.querySelector("#log-fat");
+  const fatElement = modal.querySelector("#log-fat");
 
-  const decreaseBtn =
-    modal.querySelector("#decrease-serving-btn");
+  const decreaseBtn = modal.querySelector("#decrease-serving-btn");
 
-  const increaseBtn =
-    modal.querySelector("#increase-serving-btn");
+  const increaseBtn = modal.querySelector("#increase-serving-btn");
 
-  const cancelBtn =
-    modal.querySelector("#cancel-log-meal-btn");
+  const cancelBtn = modal.querySelector("#cancel-log-meal-btn");
 
-  const confirmBtn =
-    modal.querySelector("#confirm-log-meal-btn");
+  const confirmBtn = modal.querySelector("#confirm-log-meal-btn");
 
   image.src = meal.thumbnail || "";
   image.alt = meal.name || "Meal";
@@ -1225,17 +1210,13 @@ export function openLogMealModal(
   function updateNutrition() {
     servingsElement.textContent = servings;
 
-    caloriesElement.textContent =
-      Math.round(nutrition.calories * servings);
+    caloriesElement.textContent = Math.round(nutrition.calories * servings);
 
-    proteinElement.textContent =
-      `${Math.round(nutrition.protein * servings)}g`;
+    proteinElement.textContent = `${Math.round(nutrition.protein * servings)}g`;
 
-    carbsElement.textContent =
-      `${Math.round(nutrition.carbs * servings)}g`;
+    carbsElement.textContent = `${Math.round(nutrition.carbs * servings)}g`;
 
-    fatElement.textContent =
-      `${Math.round(nutrition.fat * servings)}g`;
+    fatElement.textContent = `${Math.round(nutrition.fat * servings)}g`;
   }
 
   increaseBtn.onclick = () => {
@@ -1264,18 +1245,10 @@ export function openLogMealModal(
       name: meal.name,
       thumbnail: meal.thumbnail,
       servings,
-      calories: Math.round(
-        nutrition.calories * servings,
-      ),
-      protein: Math.round(
-        nutrition.protein * servings,
-      ),
-      carbs: Math.round(
-        nutrition.carbs * servings,
-      ),
-      fat: Math.round(
-        nutrition.fat * servings,
-      ),
+      calories: Math.round(nutrition.calories * servings),
+      protein: Math.round(nutrition.protein * servings),
+      carbs: Math.round(nutrition.carbs * servings),
+      fat: Math.round(nutrition.fat * servings),
     };
 
     onConfirm(loggedMeal);

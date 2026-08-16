@@ -534,6 +534,29 @@ logMealBtn.addEventListener("click", () => {
       foodlogTodaySection,
       clearFoodLogBtn,
     );
+    Swal.fire({
+  icon: "success",
+  title: "Meal Logged!",
+  html: `
+    <p style="font-size: 18px; color: #64748b;">
+      ${loggedMeal.name} (${loggedMeal.servings} serving)
+      has been added to your daily log.
+    </p>
+
+    <p style="
+      font-size: 22px;
+      font-weight: bold;
+      color: #059669;
+      margin-top: 10px;
+    ">
+      +${loggedMeal.calories} calories
+    </p>
+  `,
+  position: "center",
+  showConfirmButton: false,
+  timer: 2000,
+  timerProgressBar: true,
+});
   });
 });
 
